@@ -15,9 +15,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/neural-brain.webp" type="image/webp" />
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
-  <script src="hero-webgl.js" defer></script>
+  <script src="brain-network.js" defer></script>
   <title>Gustavo Sousa — AI Engineer</title>
 </head>
 <body>
@@ -45,16 +46,18 @@
       <div class="hero-ambience" aria-hidden="true"></div>
       <div class="wrap hero-body">
         <div class="hero-copy">
-          <div class="hero-overline"><span class="tiny-star" aria-hidden="true">✳</span><span data-i18n="heroEyebrow">ENGENHARIA DE IA / PORTFÓLIO 2026–27</span></div>
+          <div class="hero-overline"><span class="tiny-star" aria-hidden="true">✳</span><span data-i18n="heroEyebrow">ENGENHARIA DE IA</span></div>
           <h1 id="heroTitle"><span data-i18n="heroLine1">Construindo</span><br /><span data-i18n="heroLine2">inteligência</span><br /><em data-i18n="heroLine3">aplicada.</em></h1>
           <div class="hero-lower"><p class="hero-text" data-i18n="heroDescription">Sou Gustavo Sousa. Transformo modelos, dados e ideias em sistemas de IA que podem ser testados, avaliados e utilizados no mundo real.</p><div class="hero-actions"><a class="btn btn-solid" href="#projetos"><span data-i18n="seeProjects">Ver projetos</span><span aria-hidden="true">↘</span></a><a class="btn btn-line" href="https://github.com/GustavoSousa777" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a></div></div>
         </div>
-        <div class="hero-visual" aria-label="Escultura digital 3D abstrata representando sistemas de inteligência artificial">
+        <div class="hero-visual" role="img" aria-label="Cérebro digital tridimensional, com pontos de luz e conexões neurais animadas nas cores violeta e ciano">
           <div class="hero-lightfall" aria-hidden="true"></div>
           <div class="hero-wire hero-wire-one" aria-hidden="true"></div>
           <div class="hero-wire hero-wire-two" aria-hidden="true"></div>
-          <div class="hero-core-fallback" aria-hidden="true"></div>
-          <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+          <div class="brain-art" aria-hidden="true">
+            <img class="brain-image" src="assets/neural-brain.webp" width="1260" height="840" alt="" fetchpriority="high" decoding="async" />
+            <canvas id="brainNetwork" class="brain-network"></canvas>
+          </div>
           <span class="hero-visual-top" aria-hidden="true">ARTIFICIAL<br/>INTELLIGENCE</span>
           <span class="hero-visual-bottom" aria-hidden="true"><span class="crosshair">✳</span> HUMAN THINKING<br/> × MACHINE INTELLIGENCE</span>
           <div class="hero-visual-index" aria-hidden="true">01 / ∞</div>
@@ -63,7 +66,12 @@
       <div class="wrap hero-foot"><span>GUSTAVO SOUSA <span class="foot-slash">/</span> SÃO LUÍS, BRASIL</span><span data-i18n="heroFoot">AGENTES · RAG · MACHINE LEARNING</span><a href="#projetos" aria-label="Descer para projetos"><span data-i18n="scroll">ROLE PARA EXPLORAR</span><span aria-hidden="true"> ↓</span></a></div>
     </section>
 
-    <div class="signal-strip" aria-label="Especialidades"><div class="signal-inner"><span>BUILD</span><i>✳</i><span>EVALUATE</span><i>✳</i><span>DEPLOY</span><i>✳</i><span>AI AGENTS</span><i>✳</i><span>RAG SYSTEMS</span><i>✳</i><span>MODEL EVALUATION</span><i>✳</i><span>BUILD</span><i>✳</i><span>EVALUATE</span><i>✳</i><span>DEPLOY</span></div></div>
+    <div class="signal-strip" role="img" aria-label="Especialidades: AI Agents, RAG Systems, Model Evaluation, Build, Evaluate, Deploy">
+      <div class="signal-inner" aria-hidden="true">
+        <div class="signal-group"><span>AI AGENTS</span><i></i><span>RAG SYSTEMS</span><i></i><span>MODEL EVALUATION</span><i></i><span>BUILD</span><i></i><span>EVALUATE</span><i></i><span>DEPLOY</span><i></i></div>
+        <div class="signal-group"><span>AI AGENTS</span><i></i><span>RAG SYSTEMS</span><i></i><span>MODEL EVALUATION</span><i></i><span>BUILD</span><i></i><span>EVALUATE</span><i></i><span>DEPLOY</span><i></i></div>
+      </div>
+    </div>
 
     <section class="work section" id="projetos" aria-labelledby="projectsTitle">
       <div class="wrap">
@@ -78,12 +86,12 @@
 
     <section class="process section" aria-labelledby="processTitle"><div class="wrap process-layout"><div class="process-left"><span class="eyebrow"><span class="kicker-number">03</span> / <span data-i18n="approachKicker">COMO EU PENSO</span></span><h2 id="processTitle" data-i18n="approachTitle">Além do<br/><em>prompt.</em></h2><p data-i18n="approachDescription">Uma aplicação de IA só é boa quando funciona fora da demonstração. Meu foco é transformar possibilidades em software confiável.</p></div><div class="process-steps"><div class="step"><div class="step-n">01</div><div><h3 data-i18n="step1Title">Entender o problema</h3><p data-i18n="step1Desc">Definir o que deve melhorar, como medir e quais são as restrições.</p></div><span aria-hidden="true">↗</span></div><div class="step"><div class="step-n">02</div><div><h3 data-i18n="step2Title">Projetar e construir</h3><p data-i18n="step2Desc">Dados, modelos, APIs, interfaces, integrações e testes.</p></div><span aria-hidden="true">↗</span></div><div class="step"><div class="step-n">03</div><div><h3 data-i18n="step3Title">Avaliar e operar</h3><p data-i18n="step3Desc">Evals, rastreabilidade, falhas, segurança, custo e evolução.</p></div><span aria-hidden="true">↗</span></div></div></div></section>
 
-    <section class="about section" id="sobre" aria-labelledby="aboutTitle"><div class="wrap about-layout"><div class="about-photo-wrap"><div class="about-photo-frame"><img src="assets/gustavo-portrait.webp" alt="Retrato de Gustavo Sousa" loading="lazy" width="900" height="900" /></div><span class="photo-aside">AI / SOFTWARE<br/>ENGINEERING</span></div><div class="about-body"><span class="eyebrow"><span class="kicker-number">04</span> / <span data-i18n="aboutKicker">QUEM SOU</span></span><h2 id="aboutTitle" data-i18n="aboutHeading">Engenharia com<br/><em>curiosidade.</em></h2><p class="about-lead" data-i18n="aboutLead">Sou estudante de Engenharia de Software na UNDB, pesquisador em Visão Computacional e ex-estagiário de Análise de Dados na Vale.</p><p data-i18n="aboutParagraph">Trabalho na interseção entre IA Generativa, Machine Learning e engenharia de software. Gosto de compreender o problema, construir a solução e acompanhar o que acontece depois do deploy.</p><div class="skill-lines"><div><span>01 / AI</span><p>LLMs · RAG · LangGraph · Agents · Evals</p></div><div><span>02 / SOFTWARE</span><p>Python · FastAPI · TypeScript · Next.js · SQL</p></div><div><span>03 / DEPLOY</span><p>Docker · GitHub Actions · AWS · Azure · MLflow</p></div></div></div></div></section>
+    <section class="about section" id="sobre" aria-labelledby="aboutTitle"><div class="wrap about-layout"><div class="about-photo-wrap"><div class="about-photo-frame"><img src="assets/gustavo-portrait.webp" alt="Retrato de Gustavo Sousa" loading="lazy" width="900" height="900" /></div><span class="photo-aside">AI / SOFTWARE<br/>ENGINEERING</span></div><div class="about-body"><span class="eyebrow"><span class="kicker-number">04</span> / <span data-i18n="aboutKicker">QUEM SOU</span></span><h2 id="aboutTitle" data-i18n="aboutHeading">Engenheiro<br/><em>de IA.</em></h2><p class="about-lead" data-i18n="aboutLead">Estou finalizando a graduação em Engenharia de Software na UNDB, atuo como pesquisador em Visão Computacional e tenho experiência em Análise de Dados e Automação na Vale.</p><p data-i18n="aboutParagraph">Trabalho na interseção entre IA Generativa, Machine Learning e engenharia de software. Gosto de compreender o problema, construir a solução e acompanhar o que acontece depois do deploy.</p><div class="skill-lines"><div><span>01 / AI</span><p>LLMs · RAG · LangGraph · Agents · Evals</p></div><div><span>02 / SOFTWARE</span><p>Python · FastAPI · TypeScript · Next.js · SQL</p></div><div><span>03 / DEPLOY</span><p>Docker · GitHub Actions · AWS · Azure · MLflow</p></div></div></div></div></section>
 
     <section class="experience section" id="experiencia" aria-labelledby="experienceTitle"><div class="wrap"><div class="exp-header"><span class="eyebrow"><span class="kicker-number">05</span> / <span data-i18n="expKicker">TRAJETÓRIA</span></span><h2 id="experienceTitle" data-i18n="expHeading">Onde o trabalho<br/><em>aconteceu.</em></h2></div><div class="experience-list" id="experienceList"></div></div></section>
 
     <section class="contact section" id="contato" aria-labelledby="contactTitle"><div class="wrap contact-inner"><span class="eyebrow"><span class="kicker-number">06</span> / <span data-i18n="contactKicker">PRÓXIMA CONVERSA</span></span><h2 id="contactTitle" data-i18n="contactHeading">Tem um problema<br/><em>para resolver?</em></h2><div class="contact-bottom"><p data-i18n="contactCopy">Aberto a oportunidades de Engenharia de IA e desenvolvimento de sistemas inteligentes, preferencialmente remotas.</p><div class="contact-links"><a class="contact-main" href="mailto:gustavosousa.md20@gmail.com"><span data-i18n="emailMe">Vamos conversar por e-mail</span><span aria-hidden="true">↗</span></a><div class="social-row"><a href="https://www.linkedin.com/in/gustavosousa777" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/GustavoSousa777" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div></div></section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> GUSTAVO SOUSA</span><span>ENGINEERING INTELLIGENCE / WITH PURPOSE</span><a href="#topo" data-i18n="backTop">VOLTAR AO INÍCIO ↑</a></div></footer>
+  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> GUSTAVO SOUSA</span><span>ENGINEERING AI / WITH PURPOSE</span><a href="#topo" data-i18n="backTop">VOLTAR AO INÍCIO ↑</a></div></footer>
 </body>
 </html>

@@ -13,6 +13,8 @@ jobs:
         with:
           node-version: '22'
       - name: Syntax check
-        run: node --check app.js
+        run: |
+          node --check app.js
+          node --check brain-network.js
       - name: Content and responsive checks
         run: node --test tests/site.test.mjs

@@ -38,3 +38,42 @@ button,input{font:inherit}a{color:inherit;text-decoration:none}button{cursor:poi
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.signal-inner{animation:none}.js .reveal{opacity:1;transform:none;transition:none}.btn,.lab-card,.lab-visual img,.browser-shell,.header-cta,.mobile-toggle span,.nav{transition:none!important}}
 
 .case-details{margin-top:20px;width:100%}.case-toggle{display:flex;justify-content:space-between;align-items:center;gap:20px;list-style:none;cursor:pointer;padding:10px 0;color:inherit;font:600 12px var(--text);border-top:1px solid currentColor;opacity:.73}.case-toggle::-webkit-details-marker{display:none}.case-toggle span{transition:transform .2s}.case-details[open] .case-toggle span{transform:rotate(45deg)}.case-details .case-panel{margin-top:8px;border:0;padding:5px 0 3px}.feature-copy .case-details .case-panel ul{color:inherit;opacity:.72}.lab-content .case-details .case-panel ul{color:#aab0bd}
+
+/* refinements 2026-12-27 — preserve cinematic direction, sharpen project presentation */
+/* Neural brain: an alpha-backed 3D illustration plus an animated synapse layer; readable without JavaScript. */
+.hero-core-fallback,.hero-canvas{display:none!important}
+.hero-visual{isolation:isolate}
+.hero-visual .hero-lightfall{inset:-6%;background:radial-gradient(circle at 59% 46%,rgba(67,89,202,.22),rgba(126,69,180,.15) 38%,transparent 68%);filter:blur(35px)}
+.brain-art{position:absolute;left:50%;top:49%;width:137%;max-width:860px;aspect-ratio:3/2;transform:translate(-50%,-50%);z-index:2;pointer-events:none;animation:brain-drift 8s ease-in-out infinite alternate;will-change:transform}
+.brain-image,.brain-network{position:absolute;inset:0;width:100%;height:100%;display:block}
+.brain-image{object-fit:contain;filter:drop-shadow(0 0 30px rgba(91,79,188,.27));backface-visibility:hidden}
+.brain-network{opacity:.94}
+.hero-visual-top,.hero-visual-bottom,.hero-visual-index{z-index:4;text-shadow:0 2px 12px rgba(4,6,19,.8)}
+@keyframes brain-drift{0%{transform:translate(-50%,-51%) rotate(-1deg)}100%{transform:translate(-50%,-48%) rotate(1deg)}}
+/* Continuous marquee: two identical sets, never a blank gap, thin separators. */
+.signal-strip{position:relative}
+.signal-inner{display:flex;align-items:center;gap:0;width:max-content;min-width:0;animation:signal-marquee 36s linear infinite;will-change:transform}
+.signal-group{display:flex;align-items:center;flex:0 0 auto;gap:clamp(25px,3vw,44px);padding-right:clamp(25px,3vw,44px)}
+.signal-group span{flex:0 0 auto}
+.signal-group i{display:block;flex:0 0 1px;width:1px;height:15px;background:#73717a;font-size:0;opacity:.58}
+@keyframes signal-marquee{to{transform:translateX(-50%)}}
+.signal-strip:hover .signal-inner{animation-play-state:paused}
+/* External code arrows on the actual showcase images — visible on touch devices. */
+.feature-external{position:absolute;top:26px;right:26px;z-index:5;width:48px;height:48px;display:grid;place-items:center;background:#f0eeef;color:#15131e;border:1px solid #d6d0e5;border-radius:50%;font:24px var(--display);box-shadow:0 8px 28px rgba(8,11,20,.22);transition:transform .25s,background .25s,color .25s}
+.feature-external:hover,.feature-external:focus-visible{transform:translateY(-3px);background:#a99df0;color:#0a0b12}
+.feature-dark .feature-external{background:#f6f4f2}
+/* No perspective distortion: the full-resolution screenshots remain visually sharp. */
+.browser-shell{width:108%;max-width:890px;aspect-ratio:1918/940;transform:translateX(4%);box-shadow:0 28px 60px #0c0b204a,0 0 0 1px #f5f5f91c;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.featured-case:hover .browser-shell{transform:translateX(2%) translateY(-3px)}
+.browser-image{height:calc(100% - 32px);object-fit:contain;object-position:center top;image-rendering:auto}
+.feature-shot{padding:40px 0 40px 22px}
+.feature-shot-note{z-index:5;bottom:16px;right:20px;display:inline-flex;align-items:center;gap:4px;font:9px var(--mono);color:#353146;opacity:.8;background:rgba(245,244,241,.88);padding:8px 10px;border-radius:5px;letter-spacing:.06em}
+.feature-shot-note:hover{opacity:1;text-decoration:underline}
+.feature-dark .feature-shot-note{color:#10131b}
+.lab-card[data-project="churn"] .lab-visual img{object-fit:contain;transform:none;background:#0d1839}
+.lab-card[data-project="churn"]:hover .lab-visual img{transform:none}
+@media(max-width:1000px){.brain-art{width:145%;top:49%}.feature-external{top:16px;right:16px}}
+@media(max-width:760px){.brain-art{width:125%;top:49%}.feature-shot{padding:24px 0 30px 8px}.browser-shell{width:113%;transform:translateX(3%)}.featured-case:hover .browser-shell{transform:translateX(3%)}.feature-external{top:16px;right:16px;width:45px;height:45px}.feature-shot-note{right:10px;bottom:9px;font-size:8px}.signal-group i{height:12px}}
+@media(max-width:560px){.brain-art{width:131%}.feature-shot{height:252px}.browser-shell{width:118%}.feature-external{width:41px;height:41px;top:13px;right:12px}.feature-shot-note{font-size:7.5px}}
+@media(max-width:380px){.brain-art{width:137%}.feature-shot{height:214px}.feature-shot-note{bottom:7px}}
+@media(prefers-reduced-motion:reduce){.brain-art{animation:none}.signal-inner{animation:none!important;will-change:auto}.signal-group:nth-child(2){display:none}.feature-external{transition:none}}
