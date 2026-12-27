@@ -11,7 +11,8 @@ Portfolio pessoal de Gustavo Sousa, com foco em **Engenharia de IA, agentes, RAG
 - Descrições e métricas conferidas nos repositórios originais; resultados experimentais identificados como tal.
 - Layout responsivo para smartphones, tablets e desktop, sem scroll horizontal.
 - Navegação móvel acessível, português/inglês, tema escuro/claro e painel expansível de detalhes.
-- Animações leves de CSS e IntersectionObserver, respeitando `prefers-reduced-motion`.
+- Identidade visual refeita a partir da proposta original: tipografia editorial Syne, roxo/ciano, rede neural vetorial, seções de respiro e vitrines maiores para os principais projetos.
+- Transições e animações leves em CSS, respeitando `prefers-reduced-motion` e sem ocultar o conteúdo quando a animação não executa.
 - Site estático, sem framework, sem dependências de build, sem dados mockados e sem necessidade de chaves de API.
 
 ## Executar localmente
@@ -40,10 +41,11 @@ Há um `netlify.toml` com essas configurações e cabeçalhos de segurança bás
 - `index.html`: estrutura semântica, SEO e seções.
 - `styles.css`: identidade visual, temas, responsividade, animações.
 - `app.js`: textos PT/EN, dados dos oito projetos, experiências e interações.
+- `assets/neural-network.svg` e `assets/cover-*.svg`: ilustrações vetoriais originais e fallback de projeto.
 - `assets/favicon.svg`: ícone do site.
 - `tests/site.test.mjs`: verificações estáticas de estrutura, ordem e links dos projetos.
 
-Os cartões usam capturas públicas dos próprios repositórios quando disponíveis e mantêm arte gráfica como fallback caso as imagens não carreguem. Para evitar dependência dos URLs do GitHub no futuro, substitua as imagens externas por capturas próprias otimizadas em `assets/`.
+Os cartões usam capturas públicas dos próprios repositórios quando disponíveis e exibem capas SVG próprias quando a captura não existe ou a imagem externa falha. As capas representam conceitos técnicos, não telas simuladas. Tudo funciona como um site estático, sem exigir autenticação nem uma API.
 
 ## Testes
 

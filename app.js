@@ -2,30 +2,30 @@
 const STRINGS = {
   pt: {
     skip:'Pular para o conteúdo',navHome:'Início',navProjects:'Projetos',navAbout:'Sobre',navExperience:'Experiência',navContact:'Contato',talk:'Vamos conversar ↗',
-    heroEyebrow:'ENGENHARIA DE IA · SISTEMAS INTELIGENTES',hello:'Olá, eu sou Gustavo Sousa.',heroLine1:'Transformo IA em',heroLine2:'software que funciona.',
-    heroDescription:'Desenvolvo agentes de IA, aplicações com LLMs e RAG e soluções de Machine Learning. Do desenho da arquitetura aos testes, APIs e deploy — com foco em resolver problemas reais.',
-    seeProjects:'Explorar projetos',remote:'Aberto a oportunidades remotas',artHeading:'DO DADO À APLICAÇÃO',artInput:'Contexto & dados',artOutput:'API & experiência',artBottom:'Avaliação · testes · observabilidade',scroll:'Deslize para ver os projetos ↓',
-    proof1:'testes automatizados · Mentor de Dados',proof2:'questões de avaliação · RAG de RH',proof3:'recall em teste · Churn',projectsKicker:'TRABALHOS SELECIONADOS',projectsHeading:'Projetos com',projectsAccent:'profundidade técnica.',
-    projectsIntro:'Uma seleção de aplicações, modelos e experimentos com código, decisões de arquitetura e resultados verificáveis.',cases:'projetos',
-    moreGitHub:'Outros experimentos e estudos estão disponíveis no meu GitHub.',allRepositories:'Ver repositórios ↗',aboutKicker:'SOBRE MIM',aboutHeading:'Da pesquisa à engenharia de produto.',
+    heroEyebrow:'ENGENHARIA DE IA · SISTEMAS INTELIGENTES',hello:'Olá, eu sou Gustavo Sousa.',heroLine1:'Construo IA que',heroLine2:'vira produto real.',
+    heroDescription:'Da arquitetura à produção: agentes de IA, RAG, aplicações com LLMs e Machine Learning, desenvolvidos com engenharia, avaliação e foco no problema de negócio.',
+    talkShort:'Contato',seeProjects:'Explorar projetos',remote:'Aberto a oportunidades remotas',artHeading:'DO DADO À APLICAÇÃO',artInput:'Contexto & dados',artOutput:'API & experiência',artBottom:'Avaliação · testes · observabilidade',scroll:'Role para explorar ↓',
+    proof1:'testes automatizados · Mentor de Dados',proof2:'questões de avaliação · RAG de RH',proof3:'recall em teste · Churn',projectsKicker:'TRABALHOS SELECIONADOS',projectsHeading:'Projetos feitos para',projectsAccent:'funcionar de verdade.',
+    projectsIntro:'Arquiteturas, aplicações e modelos com código aberto, decisões técnicas e resultados documentados.',cases:'projetos',
+    moreGitHub:'Outros experimentos e estudos estão disponíveis no meu GitHub.',allRepositories:'Ver todos os repositórios ↗',aboutKicker:'SOBRE MIM',aboutHeading:'Entre pesquisa, código e produto.',
     aboutLead:'Sou graduando em Engenharia de Software na UNDB, com experiência em dados na Vale e atuação em pesquisa aplicada em Visão Computacional.',
     aboutParagraph:'Meu trabalho conecta Machine Learning e IA Generativa à engenharia de software: construo APIs, integro bancos e ferramentas, avalio modelos e estruturo aplicações que podem ser mantidas, testadas e evoluídas. Tenho especial interesse em agentes, RAG e sistemas de IA confiáveis.',
-    stackAI:'IA aplicada',stackSoftware:'Engenharia de software',expKicker:'TRAJETÓRIA',expHeading:'Experiência & pesquisa.',expIntro:'Entregas em software, dados, automação e visão computacional aplicada.',
-    contactKicker:'PRÓXIMO PASSO',contactHeading:'Tem um desafio com IA?',contactAccent:'Vamos construir a solução.',contactCopy:'Aberto a oportunidades em Engenharia de IA, aplicações com LLMs e Machine Learning, preferencialmente remotas.',emailMe:'Enviar e-mail',backTop:'Voltar ao topo ↑',
+    stackAI:'IA aplicada',stackSoftware:'Engenharia de software',expKicker:'TRAJETÓRIA',expHeading:'Experiência que virou entrega.',expIntro:'Entregas em software, dados, automação e visão computacional aplicada.',
+    contactKicker:'VAMOS CONVERSAR',contactHeading:'Vamos construir algo',contactAccent:'que faça diferença.',contactCopy:'Aberto a oportunidades em Engenharia de IA, aplicações com LLMs e Machine Learning, preferencialmente remotas.',emailMe:'Enviar e-mail',backTop:'Voltar ao topo ↑',
     caseOpen:'Ver detalhes',caseClose:'Ocultar detalhes',repository:'Código no GitHub',caseResult:'Resultado documentado',demo:'Ver demonstração'
   },
   en: {
     skip:'Skip to content',navHome:'Home',navProjects:'Projects',navAbout:'About',navExperience:'Experience',navContact:'Contact',talk:'Get in touch ↗',
-    heroEyebrow:'AI ENGINEERING · INTELLIGENT SYSTEMS',hello:"Hi, I'm Gustavo Sousa.",heroLine1:'I turn AI into',heroLine2:'software that works.',
-    heroDescription:'I build AI agents, LLM and RAG applications, and Machine Learning solutions. From architecture to tests, APIs and deployment — focused on real-world problems.',
-    seeProjects:'Explore projects',remote:'Open to remote opportunities',artHeading:'FROM DATA TO PRODUCT',artInput:'Context & data',artOutput:'API & experience',artBottom:'Evaluation · tests · observability',scroll:'Scroll to explore projects ↓',
-    proof1:'automated tests · Data Mentor',proof2:'evaluation questions · HR RAG',proof3:'test recall · Churn',projectsKicker:'SELECTED WORK',projectsHeading:'Projects with',projectsAccent:'technical depth.',
-    projectsIntro:'Selected applications, models, and experiments with code, architecture decisions, and verifiable results.',cases:'projects',
-    moreGitHub:'More experiments and studies are available on my GitHub.',allRepositories:'Browse repositories ↗',aboutKicker:'ABOUT ME',aboutHeading:'From research to product engineering.',
+    heroEyebrow:'AI ENGINEERING · INTELLIGENT SYSTEMS',hello:"Hi, I'm Gustavo Sousa.",heroLine1:'I build AI that',heroLine2:'becomes real products.',
+    heroDescription:'From architecture to production: AI agents, RAG, LLM applications, and Machine Learning built with engineering discipline, evaluation, and business goals in mind.',
+    talkShort:'Contact',seeProjects:'Explore projects',remote:'Open to remote opportunities',artHeading:'FROM DATA TO PRODUCT',artInput:'Context & data',artOutput:'API & experience',artBottom:'Evaluation · tests · observability',scroll:'Scroll to explore ↓',
+    proof1:'automated tests · Data Mentor',proof2:'evaluation questions · HR RAG',proof3:'test recall · Churn',projectsKicker:'SELECTED WORK',projectsHeading:'Projects built to',projectsAccent:'work in the real world.',
+    projectsIntro:'Architectures, applications, and models with open source code, technical decisions, and documented results.',cases:'projects',
+    moreGitHub:'More experiments and studies are available on my GitHub.',allRepositories:'Browse repositories ↗',aboutKicker:'ABOUT ME',aboutHeading:'Between research, code, and product.',
     aboutLead:'I am a Software Engineering undergraduate at UNDB, with data experience at Vale and applied computer vision research.',
     aboutParagraph:'My work bridges Machine Learning and Generative AI with software engineering: I build APIs, integrate databases and tools, evaluate models, and develop applications that can be tested, maintained, and improved. I am particularly interested in agents, RAG, and dependable AI systems.',
-    stackAI:'Applied AI',stackSoftware:'Software engineering',expKicker:'BACKGROUND',expHeading:'Experience & research.',expIntro:'Practical work in software, data, automation, and applied computer vision.',
-    contactKicker:'NEXT STEP',contactHeading:'Working on an AI challenge?',contactAccent:"Let's build the solution.",contactCopy:'Open to opportunities in AI Engineering, LLM applications, and Machine Learning, preferably remote.',emailMe:'Send an email',backTop:'Back to top ↑',
+    stackAI:'Applied AI',stackSoftware:'Software engineering',expKicker:'BACKGROUND',expHeading:'Experience turned into impact.',expIntro:'Practical work in software, data, automation, and applied computer vision.',
+    contactKicker:'LET’S TALK',contactHeading:"Let’s build something",contactAccent:'that makes a difference.',contactCopy:'Open to opportunities in AI Engineering, LLM applications, and Machine Learning, preferably remote.',emailMe:'Send an email',backTop:'Back to top ↑',
     caseOpen:'View details',caseClose:'Hide details',repository:'View source',caseResult:'Documented result',demo:'View demo'
   }
 };
@@ -128,10 +128,13 @@ function projectCard(p,index){
   const bullets=english?p.pointsEn:p.points;
   const kind=english?p.kindEn:p.kind;
   const repoUrl=`https://github.com/GustavoSousa777/${p.repo}`;
-  const image=p.image?`<img class="project-screenshot" src="${p.image}" loading="lazy" decoding="async" alt="${escaped(english?'Project preview':'Captura do projeto')} — ${escaped(title)}" onerror="this.hidden=true">`:'';
-  return `<article class="project-card reveal" data-project="${p.id}">
+  const cover=`assets/cover-${p.id}.svg`;
+  const src=p.image||cover;
+  const image=`<img class="project-screenshot" src="${src}" loading="lazy" decoding="async" alt="${escaped(english?'Project visual':'Visual do projeto')} — ${escaped(title)}" onerror="if(this.src.indexOf('cover-${p.id}.svg')===-1){this.onerror=null;this.src='${cover}'}else{this.hidden=true}">`;
+  const feature=index<2?' project-card--featured':'';
+  return `<article class="project-card${feature}" data-project="${p.id}">
     <div class="project-visual project-visual--${p.visual}" style="--card-bg:${visualGradient(p.visual)}"><div class="visual-abstract" aria-hidden="true">${escaped(p.art)}</div>${image}<span class="visual-number">PROJECT / ${String(index+1).padStart(2,'0')}</span><span class="visual-kind">${escaped(kind)}</span></div>
-    <div class="project-content"><div class="project-topline"><span class="project-category">${escaped(kind)}</span><span class="project-index">0${index+1} / 08</span></div><h3>${escaped(title)}</h3><p>${escaped(summary)}</p>
+    <div class="project-content"><div class="project-topline"><span class="project-category">${escaped(kind)}</span><span class="project-index">${String(index+1).padStart(2,'0')} / 08</span></div><h3>${escaped(title)}</h3><p>${escaped(summary)}</p>
     <div class="project-metric"><span class="metric-glyph" aria-hidden="true">✦</span><div><strong>${escaped(metric)}</strong><span>${escaped(note)}</span></div></div>
     <div class="project-tags">${p.tags.map(tag=>`<span class="tag">${escaped(tag)}</span>`).join('')}</div>
     <div class="project-links"><a href="${repoUrl}" target="_blank" rel="noopener noreferrer" aria-label="${escaped(t.repository)} — ${escaped(title)}">${escaped(t.repository)} <span aria-hidden="true">↗</span></a><button class="case-toggle" type="button" aria-controls="details-${p.id}" aria-expanded="false">${escaped(t.caseOpen)} <span class="chevron" aria-hidden="true">⌄</span></button></div>
@@ -148,7 +151,7 @@ menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('is-ope
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape')closeMenu()});
 document.addEventListener('click',ev=>{if(!nav.contains(ev.target)&&!menuButton.contains(ev.target))closeMenu()});
-window.matchMedia('(min-width: 821px)').addEventListener('change',ev=>{if(ev.matches)closeMenu()});
+window.matchMedia('(min-width: 761px)').addEventListener?.('change',ev=>{if(ev.matches)closeMenu()});
 languageButton.addEventListener('click',()=>{language=language==='pt'?'en':'pt';safeStorage.set('portfolio-language',language);render()});
 themeButton.addEventListener('click',()=>setTheme(theme==='dark'?'light':'dark'));
 document.getElementById('year').textContent=String(new Date().getFullYear());
