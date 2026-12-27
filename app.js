@@ -1,32 +1,51 @@
-/* Portfolio content: manually curated from documented repositories. No mock metrics. */
-const STRINGS = {
-  pt: {
-    skip:'Pular para o conteúdo',navHome:'Início',navProjects:'Projetos',navAbout:'Sobre',navExperience:'Experiência',navContact:'Contato',talk:'Vamos conversar ↗',
-    heroEyebrow:'ENGENHARIA DE IA · SISTEMAS INTELIGENTES',hello:'Olá, eu sou Gustavo Sousa.',heroLine1:'Construo IA que',heroLine2:'vira produto real.',
-    heroDescription:'Da arquitetura à produção: agentes de IA, RAG, aplicações com LLMs e Machine Learning, desenvolvidos com engenharia, avaliação e foco no problema de negócio.',
-    talkShort:'Contato',seeProjects:'Explorar projetos',remote:'Aberto a oportunidades remotas',artHeading:'DO DADO À APLICAÇÃO',artInput:'Contexto & dados',artOutput:'API & experiência',artBottom:'Avaliação · testes · observabilidade',scroll:'Role para explorar ↓',
-    proof1:'testes automatizados · Mentor de Dados',proof2:'questões de avaliação · RAG de RH',proof3:'recall em teste · Churn',projectsKicker:'TRABALHOS SELECIONADOS',projectsHeading:'Projetos feitos para',projectsAccent:'funcionar de verdade.',
-    projectsIntro:'Arquiteturas, aplicações e modelos com código aberto, decisões técnicas e resultados documentados.',cases:'projetos',
-    moreGitHub:'Outros experimentos e estudos estão disponíveis no meu GitHub.',allRepositories:'Ver todos os repositórios ↗',aboutKicker:'SOBRE MIM',aboutHeading:'Entre pesquisa, código e produto.',
-    aboutLead:'Sou graduando em Engenharia de Software na UNDB, com experiência em dados na Vale e atuação em pesquisa aplicada em Visão Computacional.',
-    aboutParagraph:'Meu trabalho conecta Machine Learning e IA Generativa à engenharia de software: construo APIs, integro bancos e ferramentas, avalio modelos e estruturo aplicações que podem ser mantidas, testadas e evoluídas. Tenho especial interesse em agentes, RAG e sistemas de IA confiáveis.',
-    stackAI:'IA aplicada',stackSoftware:'Engenharia de software',expKicker:'TRAJETÓRIA',expHeading:'Experiência que virou entrega.',expIntro:'Entregas em software, dados, automação e visão computacional aplicada.',
-    contactKicker:'VAMOS CONVERSAR',contactHeading:'Vamos construir algo',contactAccent:'que faça diferença.',contactCopy:'Aberto a oportunidades em Engenharia de IA, aplicações com LLMs e Machine Learning, preferencialmente remotas.',emailMe:'Enviar e-mail',backTop:'Voltar ao topo ↑',
-    caseOpen:'Ver detalhes',caseClose:'Ocultar detalhes',repository:'Código no GitHub',caseResult:'Resultado documentado',demo:'Ver demonstração'
+/* Dados autorais verificados nos repositórios públicos. Interface estática, sem credenciais nem métricas inventadas. */
+'use strict';
+const UI = {
+  pt:{
+    navProjects:'Projetos',navAbout:'Sobre',navExperience:'Experiência',navContact:'Contato',talk:'Vamos conversar',
+    heroEyebrow:'ENGENHARIA DE IA / PORTFÓLIO 2026–27',heroLine1:'Construindo',heroLine2:'inteligência',heroLine3:'aplicada.',
+    heroDescription:'Sou Gustavo Sousa. Transformo modelos, dados e ideias em sistemas de IA que podem ser testados, avaliados e utilizados no mundo real.',
+    seeProjects:'Ver projetos',heroFoot:'AGENTES · RAG · MACHINE LEARNING',scroll:'ROLE PARA EXPLORAR',
+    projectsKicker:'TRABALHO SELECIONADO',projectsHeading:'Ideias viram<br/><em>engenharia.</em>',
+    projectsIntro:'Aplicações e modelos que mostram o processo inteiro: problema, arquitetura, implementação, avaliação e entrega.',
+    labKicker:'EXPERIMENTOS & PESQUISA',labIntro:'Outros projetos, de fine-tuning a séries temporais.',
+    allWorkNote:'Cada projeto tem código e documentação públicos.',allRepositories:'Explorar todos os repositórios',
+    approachKicker:'COMO EU PENSO',approachTitle:'Além do<br/><em>prompt.</em>',
+    approachDescription:'Uma aplicação de IA só é boa quando funciona fora da demonstração. Meu foco é transformar possibilidades em software confiável.',
+    step1Title:'Entender o problema',step1Desc:'Definir o que deve melhorar, como medir e quais são as restrições.',
+    step2Title:'Projetar e construir',step2Desc:'Dados, modelos, APIs, interfaces, integrações e testes.',
+    step3Title:'Avaliar e operar',step3Desc:'Evals, rastreabilidade, falhas, segurança, custo e evolução.',
+    aboutKicker:'QUEM SOU',aboutHeading:'Engenharia com<br/><em>curiosidade.</em>',
+    aboutLead:'Sou estudante de Engenharia de Software na UNDB, pesquisador em Visão Computacional e ex-estagiário de Análise de Dados na Vale.',
+    aboutParagraph:'Trabalho na interseção entre IA Generativa, Machine Learning e engenharia de software. Gosto de compreender o problema, construir a solução e acompanhar o que acontece depois do deploy.',
+    expKicker:'TRAJETÓRIA',expHeading:'Onde o trabalho<br/><em>aconteceu.</em>',
+    contactKicker:'PRÓXIMA CONVERSA',contactHeading:'Tem um problema<br/><em>para resolver?</em>',
+    contactCopy:'Aberto a oportunidades de Engenharia de IA e desenvolvimento de sistemas inteligentes, preferencialmente remotas.',
+    emailMe:'Vamos conversar por e-mail',backTop:'VOLTAR AO INÍCIO ↑',
+    outcome:'RESULTADO / MÉTRICA',source:'Ver código no GitHub',inside:'Sobre o projeto',expand:'Ver detalhes',collapse:'Fechar detalhes',preview:'PREVIEW / APLICAÇÃO REAL'
   },
-  en: {
-    skip:'Skip to content',navHome:'Home',navProjects:'Projects',navAbout:'About',navExperience:'Experience',navContact:'Contact',talk:'Get in touch ↗',
-    heroEyebrow:'AI ENGINEERING · INTELLIGENT SYSTEMS',hello:"Hi, I'm Gustavo Sousa.",heroLine1:'I build AI that',heroLine2:'becomes real products.',
-    heroDescription:'From architecture to production: AI agents, RAG, LLM applications, and Machine Learning built with engineering discipline, evaluation, and business goals in mind.',
-    talkShort:'Contact',seeProjects:'Explore projects',remote:'Open to remote opportunities',artHeading:'FROM DATA TO PRODUCT',artInput:'Context & data',artOutput:'API & experience',artBottom:'Evaluation · tests · observability',scroll:'Scroll to explore ↓',
-    proof1:'automated tests · Data Mentor',proof2:'evaluation questions · HR RAG',proof3:'test recall · Churn',projectsKicker:'SELECTED WORK',projectsHeading:'Projects built to',projectsAccent:'work in the real world.',
-    projectsIntro:'Architectures, applications, and models with open source code, technical decisions, and documented results.',cases:'projects',
-    moreGitHub:'More experiments and studies are available on my GitHub.',allRepositories:'Browse repositories ↗',aboutKicker:'ABOUT ME',aboutHeading:'Between research, code, and product.',
-    aboutLead:'I am a Software Engineering undergraduate at UNDB, with data experience at Vale and applied computer vision research.',
-    aboutParagraph:'My work bridges Machine Learning and Generative AI with software engineering: I build APIs, integrate databases and tools, evaluate models, and develop applications that can be tested, maintained, and improved. I am particularly interested in agents, RAG, and dependable AI systems.',
-    stackAI:'Applied AI',stackSoftware:'Software engineering',expKicker:'BACKGROUND',expHeading:'Experience turned into impact.',expIntro:'Practical work in software, data, automation, and applied computer vision.',
-    contactKicker:'LET’S TALK',contactHeading:"Let’s build something",contactAccent:'that makes a difference.',contactCopy:'Open to opportunities in AI Engineering, LLM applications, and Machine Learning, preferably remote.',emailMe:'Send an email',backTop:'Back to top ↑',
-    caseOpen:'View details',caseClose:'Hide details',repository:'View source',caseResult:'Documented result',demo:'View demo'
+  en:{
+    navProjects:'Work',navAbout:'About',navExperience:'Experience',navContact:'Contact',talk:'Get in touch',
+    heroEyebrow:'AI ENGINEERING / PORTFOLIO 2026–27',heroLine1:'Building',heroLine2:'intelligence',heroLine3:'that works.',
+    heroDescription:'I’m Gustavo Sousa. I turn models, data and ideas into AI systems that can be tested, evaluated and used in the real world.',
+    seeProjects:'Explore work',heroFoot:'AGENTS · RAG · MACHINE LEARNING',scroll:'SCROLL TO EXPLORE',
+    projectsKicker:'SELECTED WORK',projectsHeading:'Ideas become<br/><em>engineering.</em>',
+    projectsIntro:'Applications and models demonstrating the full journey: problem, architecture, implementation, evaluation and delivery.',
+    labKicker:'EXPERIMENTS & RESEARCH',labIntro:'Other work, from fine-tuning to time series.',
+    allWorkNote:'Every project has public code and documentation.',allRepositories:'Explore all repositories',
+    approachKicker:'HOW I THINK',approachTitle:'Beyond the<br/><em>prompt.</em>',
+    approachDescription:'An AI application is only good when it works beyond the demo. I focus on turning possibilities into reliable software.',
+    step1Title:'Understand the problem',step1Desc:'Define what should improve, how to measure it and what the constraints are.',
+    step2Title:'Design and build',step2Desc:'Data, models, APIs, interfaces, integrations and tests.',
+    step3Title:'Evaluate and operate',step3Desc:'Evals, traces, failures, security, cost and iteration.',
+    aboutKicker:'ABOUT ME',aboutHeading:'Engineering with<br/><em>curiosity.</em>',
+    aboutLead:'I study Software Engineering at UNDB, work in applied Computer Vision research and previously worked as a Data Analysis Intern at Vale.',
+    aboutParagraph:'I work at the intersection of Generative AI, Machine Learning and software engineering. I like understanding the problem, building the solution and monitoring what happens after deployment.',
+    expKicker:'EXPERIENCE',expHeading:'Where the work<br/><em>happened.</em>',
+    contactKicker:'NEXT CONVERSATION',contactHeading:'Have a problem<br/><em>worth solving?</em>',
+    contactCopy:'Open to AI Engineering and intelligent software opportunities, preferably remote.',
+    emailMe:'Let’s talk by email',backTop:'BACK TO TOP ↑',
+    outcome:'OUTCOME / EVALUATION',source:'View GitHub source',inside:'Inside the project',expand:'Show details',collapse:'Hide details',preview:'PREVIEW / ACTUAL APPLICATION'
   }
 };
 const PROJECTS = [
@@ -108,51 +127,37 @@ const EXPERIENCES = [
   {date:'jan/2026 — dez/2026',dateEn:'Jan 2026 — Dec 2026',role:'Estagiário de Análise de Dados',roleEn:'Data Analysis Intern',company:'Vale · Metais Ferrosos',companyEn:'Vale · Ferrous Metals',text:'Power BI conectado a dados no Azure para acompanhamento da programação D+1. Automação preventiva de capacidade do SharePoint com Power Automate e aplicativo Power Apps para simplificar a geração de cards operacionais.',textEn:'Power BI dashboards backed by Azure data for D+1 planning. Preventive SharePoint storage alerts using Power Automate and a Power Apps tool simplifying operational card creation.',tags:['Power BI','Azure','Power Automate','Power Apps']},
   {date:'set/2025 — nov/2025',dateEn:'Sep 2025 — Nov 2025',role:'Estagiário de Análise de Dados',roleEn:'Data Analysis Intern',company:'Personal Prime',companyEn:'Personal Prime',text:'Correção de inconsistências e atualização em dashboard comercial com TypeScript, Tailwind e APIs de GestãoClick e Kommo. Reconstrução de loja Shopify, manutenção de landing pages e trabalho com Supabase, Scrum e Jira.',textEn:'Fixed data consistency and refresh issues in a TypeScript/Tailwind sales dashboard using GestãoClick and Kommo APIs. Rebuilt a Shopify store, maintained landing pages, and worked with Supabase, Scrum, and Jira.',tags:['TypeScript','APIs','Shopify','Jira']}
 ];
-const grid = document.querySelector('#projectsGrid');
-const experienceList = document.querySelector('#experienceList');
-const languageButton = document.querySelector('#languageButton');
-const themeButton = document.querySelector('#themeButton');
-const menuButton = document.querySelector('#menuButton');
-const nav = document.querySelector('#mainNav');
-const safeStorage = {get(key){try{return localStorage.getItem(key)}catch{return null}},set(key,value){try{localStorage.setItem(key,value)}catch{}}};
-let language = safeStorage.get('portfolio-language') === 'en' ? 'en' : 'pt';
-let theme = safeStorage.get('portfolio-theme') === 'light' ? 'light' : 'dark';
-let observer;
-const escaped = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function projectCard(p,index){
-  const english=language==='en',t=STRINGS[language];
-  const title=english?(p.nameEn||p.name):p.name;
-  const summary=english?p.summaryEn:p.summary;
-  const metric=english?p.metricEn:p.metric;
-  const note=english?p.metricNoteEn:p.metricNote;
-  const bullets=english?p.pointsEn:p.points;
-  const kind=english?p.kindEn:p.kind;
-  const repoUrl=`https://github.com/GustavoSousa777/${p.repo}`;
-  const cover=`assets/cover-${p.id}.svg`;
-  const src=p.image||cover;
-  const image=`<img class="project-screenshot" src="${src}" loading="lazy" decoding="async" alt="${escaped(english?'Project visual':'Visual do projeto')} — ${escaped(title)}" onerror="if(this.src.indexOf('cover-${p.id}.svg')===-1){this.onerror=null;this.src='${cover}'}else{this.hidden=true}">`;
-  const feature=index<2?' project-card--featured':'';
-  return `<article class="project-card${feature}" data-project="${p.id}">
-    <div class="project-visual project-visual--${p.visual}" style="--card-bg:${visualGradient(p.visual)}"><div class="visual-abstract" aria-hidden="true">${escaped(p.art)}</div>${image}<span class="visual-number">PROJECT / ${String(index+1).padStart(2,'0')}</span><span class="visual-kind">${escaped(kind)}</span></div>
-    <div class="project-content"><div class="project-topline"><span class="project-category">${escaped(kind)}</span><span class="project-index">${String(index+1).padStart(2,'0')} / 08</span></div><h3>${escaped(title)}</h3><p>${escaped(summary)}</p>
-    <div class="project-metric"><span class="metric-glyph" aria-hidden="true">✦</span><div><strong>${escaped(metric)}</strong><span>${escaped(note)}</span></div></div>
-    <div class="project-tags">${p.tags.map(tag=>`<span class="tag">${escaped(tag)}</span>`).join('')}</div>
-    <div class="project-links"><a href="${repoUrl}" target="_blank" rel="noopener noreferrer" aria-label="${escaped(t.repository)} — ${escaped(title)}">${escaped(t.repository)} <span aria-hidden="true">↗</span></a><button class="case-toggle" type="button" aria-controls="details-${p.id}" aria-expanded="false">${escaped(t.caseOpen)} <span class="chevron" aria-hidden="true">⌄</span></button></div>
-    <div class="case-panel" id="details-${p.id}" hidden><ul>${bullets.map(x=>`<li>${escaped(x)}</li>`).join('')}</ul></div></div></article>`;
-}
-function visualGradient(name){return ({mentor:'linear-gradient(125deg,#111b3e,#29215a)',rh:'linear-gradient(135deg,#391b2d,#4c1e31)',ticket:'linear-gradient(135deg,#102844,#1c4764)',churn:'linear-gradient(135deg,#201342,#35226d)',melanoma:'linear-gradient(135deg,#163147,#2a455d)',databricks:'linear-gradient(135deg,#452015,#772f18)',mmm:'linear-gradient(135deg,#103d35,#214d40)',forecast:'linear-gradient(135deg,#202e55,#344871)'})[name]||'#1a2444'}
-function experienceCard(item){let en=language==='en';return `<article class="experience-item reveal"><div class="experience-period">${escaped(en?item.dateEn:item.date)}</div><div class="experience-content"><h3>${escaped(en?item.roleEn:item.role)}</h3><span class="experience-company">${escaped(en?item.companyEn:item.company)}</span><p>${escaped(en?item.textEn:item.text)}</p><div class="experience-chips">${item.tags.map(t=>`<span>${escaped(t)}</span>`).join('')}</div></div></article>`}
-function render(){const t=STRINGS[language];document.documentElement.lang=language==='en'?'en':'pt';document.querySelectorAll('[data-i18n]').forEach(el=>{const value=t[el.dataset.i18n];if(value!==undefined)el.textContent=value});grid.innerHTML=PROJECTS.map(projectCard).join('');experienceList.innerHTML=EXPERIENCES.map(experienceCard).join('');languageButton.textContent=language==='pt'?'EN':'PT';languageButton.setAttribute('aria-label',language==='pt'?'Switch to English':'Mudar para português');document.title=language==='en'?'Gustavo Sousa | AI Engineer':'Gustavo Sousa | Engenheiro de IA';bindDetails();observeReveal()}
-function bindDetails(){grid.querySelectorAll('.case-toggle').forEach(button=>button.addEventListener('click',()=>{const panel=document.getElementById(button.getAttribute('aria-controls'));const opened=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!opened));button.innerHTML=`${escaped(STRINGS[language][opened?'caseOpen':'caseClose'])} <span class="chevron" aria-hidden="true">⌄</span>`;panel.hidden=opened}))}
-function observeReveal(){if(observer)observer.disconnect();const cards=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){cards.forEach(x=>x.classList.add('is-visible'));return}observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}})},{threshold:.08,rootMargin:'0px 0px 80px 0px'});cards.forEach(x=>observer.observe(x))}
-function setTheme(next){theme=next;document.documentElement.dataset.theme=theme;themeButton.setAttribute('aria-label',theme==='dark'?'Ativar tema claro':'Ativar tema escuro');document.getElementById('themeGlyph').textContent=theme==='dark'?'☀':'☾';safeStorage.set('portfolio-theme',theme)}
+
+const featureHost=document.querySelector('#featuredProjects');
+const labHost=document.querySelector('#labProjects');
+const expHost=document.querySelector('#experienceList');
+const menuButton=document.querySelector('#menuButton');
+const nav=document.querySelector('#mainNav');
+const languageButton=document.querySelector('#languageButton');
+const escapeHTML=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const localMemory={get:(key)=>{try{return localStorage.getItem(key)}catch{return null}},set:(key,v)=>{try{localStorage.setItem(key,v)}catch{}}};
+let language=localMemory.get('portfolio-language')==='en'?'en':'pt';
+let revealObserver;
+const screenshotSource={mentor:'assets/mentor-interface.webp',rh:'assets/rh-interface.webp',churn:'assets/churn-interface.webp'};
+function getProjectData(p){const en=language==='en';return {title:en?(p.nameEn||p.name):p.name,summary:en?p.summaryEn:p.summary,kind:en?p.kindEn:p.kind,metric:en?p.metricEn:p.metric,note:en?p.metricNoteEn:p.metricNote,points:en?p.pointsEn:p.points}}
+function detail(p){const t=UI[language],m=getProjectData(p);return `<details class="case-details"><summary class="case-toggle">${escapeHTML(t.inside)} <span aria-hidden="true">+</span></summary><div class="case-panel"><ul>${m.points.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ul></div></details>`}
+function featureTitle(p){if(p.id==='mentor')return language==='en'?'Data <em>Mentor.</em>':'Mentor <em>de Dados.</em>';return language==='en'?'HR RAG <em>Assistant.</em>':'Assistente <em>RAG de RH.</em>'}
+function renderFeature(p,index){const t=UI[language],m=getProjectData(p),repo=`https://github.com/GustavoSousa777/${p.repo}`,img=screenshotSource[p.id];return `<article class="featured-case${index===1?' feature-dark':''} reveal" data-project="${p.id}"><div class="feature-copy"><span class="feature-index">FEATURED / ${String(index+1).padStart(2,'0')}</span><div class="feature-category">${escapeHTML(m.kind)}</div><h3>${featureTitle(p)}</h3><p>${escapeHTML(m.summary)}</p><div class="feature-outcome"><strong>${escapeHTML(m.metric)}</strong><small>${escapeHTML(m.note)}</small></div><div class="feature-actions"><a href="${repo}" rel="noopener noreferrer" target="_blank">${escapeHTML(t.source)} <span aria-hidden="true">↗</span></a></div>${detail(p)}</div><div class="feature-shot"><div class="browser-shell"><div class="browser-bar"><i></i><i></i><i></i><span>${p.id==='mentor'?'mentor-de-dados':'rag-rh'} / showcase</span></div><img class="browser-image" src="${img}" alt="${language==='en'?'Real interface of':'Interface real de'} ${escapeHTML(m.title)}" loading="lazy" width="1400" height="740"></div><span class="feature-shot-note">${escapeHTML(t.preview)}</span></div></article>`}
+function renderLab(p,index){const t=UI[language],m=getProjectData(p);const repo=`https://github.com/GustavoSousa777/${p.repo}`;const cover=`assets/cover-${p.id}.svg`;const preferred=screenshotSource[p.id]||p.image||cover;return `<article class="lab-card reveal" data-project="${p.id}"><div class="lab-visual"><img src="${escapeHTML(preferred)}" data-fallback="${cover}" alt="${language==='en'?'Project image':'Imagem do projeto'}: ${escapeHTML(m.title)}" loading="lazy" decoding="async" width="780" height="450"><span class="lab-number">${String(index+1).padStart(2,'0')} / 08</span><a class="lab-external" href="${repo}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(t.source)} — ${escapeHTML(m.title)}">↗</a></div><div class="lab-content"><span class="lab-category">${escapeHTML(m.kind)}</span><h3>${escapeHTML(m.title)}</h3><p>${escapeHTML(m.summary)}</p><div class="lab-metric"><strong>${escapeHTML(m.metric)}</strong><span>${escapeHTML(m.note)}</span></div><div class="tags">${p.tags.slice(0,5).map(tag=>`<span>${escapeHTML(tag)}</span>`).join('')}</div><div class="lab-links"><a href="${repo}" rel="noopener noreferrer" target="_blank">${escapeHTML(t.source)} ↗</a></div>${detail(p)}</div></article>`}
+function renderExperience(x){const en=language==='en';const role=en?x.roleEn:x.role;const company=en?x.companyEn:x.company;const text=en?x.textEn:x.text;const date=en?x.dateEn:x.date;return `<article class="experience-item reveal"><div class="experience-period">${escapeHTML(date)}</div><div class="experience-content"><h3>${escapeHTML(role)}</h3><span class="experience-company">${escapeHTML(company)}</span><p>${escapeHTML(text)}</p><div class="experience-chips">${x.tags.map(s=>`<span>${escapeHTML(s)}</span>`).join('')}</div></div></article>`}
+function watchReveals(){if(revealObserver){revealObserver.disconnect();revealObserver=null;}const els=document.querySelectorAll('.reveal');if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(el=>el.classList.add('is-visible'));return}revealObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}}},{rootMargin:'0px 0px 70px 0px',threshold:.07});els.forEach(el=>revealObserver.observe(el))}
+const trustedHTMLKeys=new Set(['projectsHeading','approachTitle','aboutHeading','expHeading','contactHeading']);
+function render(){const t=UI[language];document.documentElement.lang=language==='en'?'en':'pt';document.title=language==='en'?'Gustavo Sousa — AI Engineer | Portfolio':'Gustavo Sousa — Engenheiro de IA | Portfólio';for(const el of document.querySelectorAll('[data-i18n]')){let key=el.dataset.i18n;if(t[key]!==undefined){if(trustedHTMLKeys.has(key))el.innerHTML=t[key];else el.textContent=t[key]}}featureHost.innerHTML=PROJECTS.slice(0,2).map(renderFeature).join('');labHost.innerHTML=PROJECTS.slice(2).map((p,i)=>renderLab(p,i+2)).join('');expHost.innerHTML=EXPERIENCES.map(renderExperience).join('');languageButton.textContent=language==='pt'?'EN':'PT';languageButton.setAttribute('aria-label',language==='pt'?'Switch to English':'Mudar para português');for(const img of document.querySelectorAll('img[data-fallback]'))img.addEventListener('error',()=>{const fallback=img.dataset.fallback;if(fallback && !img.src.endsWith(fallback))img.src=fallback},{once:true});watchReveals()}
 function closeMenu(){nav.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Abrir menu')}
 menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Fechar menu':'Abrir menu')});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
-document.addEventListener('keydown',ev=>{if(ev.key==='Escape')closeMenu()});
-document.addEventListener('click',ev=>{if(!nav.contains(ev.target)&&!menuButton.contains(ev.target))closeMenu()});
-window.matchMedia('(min-width: 761px)').addEventListener?.('change',ev=>{if(ev.matches)closeMenu()});
-languageButton.addEventListener('click',()=>{language=language==='pt'?'en':'pt';safeStorage.set('portfolio-language',language);render()});
-themeButton.addEventListener('click',()=>setTheme(theme==='dark'?'light':'dark'));
+for(const link of nav.querySelectorAll('a'))link.addEventListener('click',closeMenu);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menuButton.contains(e.target))closeMenu()});
+matchMedia('(min-width:761px)').addEventListener?.('change',e=>{if(e.matches)closeMenu()});
+languageButton.addEventListener('click',()=>{language=language==='pt'?'en':'pt';localMemory.set('portfolio-language',language);render()});
+const progress=document.getElementById('scrollProgress');let ticking=false;
+function updateProgress(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.transform=`scaleX(${max>0?Math.max(0,Math.min(1,scrollY/max)):0})`;ticking=false}
+window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(updateProgress)}},{passive:true});
 document.getElementById('year').textContent=String(new Date().getFullYear());
-setTheme(theme);render();
+// Mark only after inserting content; no invisible content if a script fails.
+render();document.documentElement.classList.add('js');updateProgress();

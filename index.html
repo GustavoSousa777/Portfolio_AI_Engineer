@@ -1,78 +1,89 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070714">
-  <meta name="description" content="Gustavo Sousa — Engenheiro de IA. Projetos reais com agentes, LLMs, RAG, fine-tuning, Machine Learning e engenharia de software.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Gustavo Sousa | AI Engineer">
-  <meta property="og:description" content="Projetos de Engenharia de IA: do experimento ao software funcional.">
-  <title>Gustavo Sousa | Engenheiro de IA</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#090b10" />
+  <meta name="description" content="Gustavo Sousa — AI Engineer. Agentes de IA, RAG, aplicações com LLMs, Machine Learning e engenharia de software. Oito projetos com código, arquitetura e resultados documentados." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gustavo Sousa — AI Engineer | Portfolio" />
+  <meta property="og:description" content="Da hipótese à produção. Portfólio de Engenharia de IA, RAG e Machine Learning." />
+  <meta property="og:url" content="https://gustavosousa777.netlify.app/" />
+  <meta property="og:image" content="https://gustavosousa777.netlify.app/assets/og-cover.webp" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+  <script src="hero-webgl.js" defer></script>
+  <title>Gustavo Sousa — AI Engineer</title>
 </head>
 <body>
-<a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
-<header class="site-header" id="topo">
-  <div class="shell header-inner">
-    <a class="brand" href="#inicio" aria-label="Gustavo Sousa, início"><span class="brand-mark">[GS<span>.</span>]</span><span class="brand-label">GUSTAVO SOUSA <small>AI ENGINEER</small></span></a>
-    <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
-      <a href="#inicio"><span>01</span><span data-i18n="navHome">Início</span></a>
-      <a href="#projetos"><span>02</span><span data-i18n="navProjects">Projetos</span></a>
-      <a href="#sobre"><span>03</span><span data-i18n="navAbout">Sobre</span></a>
-      <a href="#experiencia"><span>04</span><span data-i18n="navExperience">Experiência</span></a>
-      <a href="#contato"><span>05</span><span data-i18n="navContact">Contato</span></a>
-    </nav>
-    <div class="header-actions">
-      <button class="icon-button language-button" id="languageButton" type="button" aria-label="Switch to English">EN</button>
-      <button class="icon-button theme-button" id="themeButton" type="button" aria-label="Ativar tema claro"><span id="themeGlyph" aria-hidden="true">☀</span></button>
-      <a class="header-contact" href="mailto:gustavosousa.md20@gmail.com"><span data-i18n="talkShort">Contato</span><span aria-hidden="true">↗</span></a>
-      <button class="menu-button" id="menuButton" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-</header>
-<main id="conteudo">
-  <section class="hero" id="inicio" aria-labelledby="heroTitle">
-    <div class="hero-grain" aria-hidden="true"></div>
-    <div class="shell hero-layout">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-i18n="heroEyebrow">ENGENHARIA DE IA · SISTEMAS INTELIGENTES</span></p>
-        <p class="hero-overline" data-i18n="hello">Olá, eu sou Gustavo Sousa.</p>
-        <h1 id="heroTitle"><span data-i18n="heroLine1">Construo IA que</span><br><span class="gradient-text" data-i18n="heroLine2">vira produto real.</span></h1>
-        <p class="hero-description" data-i18n="heroDescription">Da arquitetura à produção: agentes de IA, RAG, aplicações com LLMs e Machine Learning, desenvolvidos com engenharia, avaliação e foco no problema de negócio.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#projetos"><span data-i18n="seeProjects">Explorar projetos</span><span aria-hidden="true">↗</span></a><a class="button button-secondary" href="https://github.com/GustavoSousa777" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-meta"><span><span class="meta-ico" aria-hidden="true">◎</span> São Luís · Maranhão</span><span><span class="meta-ico" aria-hidden="true">✳</span> <span data-i18n="remote">Aberto a oportunidades remotas</span></span></div>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="hero-light hero-light--one"></div><div class="hero-light hero-light--two"></div>
-        <div class="orbit-ring orbit-ring--outer"></div><div class="orbit-ring orbit-ring--middle"></div><div class="orbit-ring orbit-ring--inner"></div>
-        <div class="hero-orbit-art"><img src="assets/neural-network.svg" alt="" fetchpriority="high" width="650" height="650"></div>
-        <div class="orbit-label orbit-label--top"><span class="mini-dot"></span> INTELLIGENCE / SYSTEMS</div>
-        <div class="orbit-label orbit-label--bottom"><span class="orbit-label-strong">AI</span><span>BUILD · EVALUATE · DEPLOY</span></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="top-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="header" id="topo">
+    <div class="wrap header-inner">
+      <a href="#inicio" class="brand" aria-label="Gustavo Sousa, início"><span class="brand-symbol" aria-hidden="true">g<span>·</span>s</span><span class="brand-name">GUSTAVO SOUSA <small>AI / SOFTWARE ENGINEER</small></span></a>
+      <nav class="nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#projetos" data-i18n="navProjects">Projetos</a>
+        <a href="#sobre" data-i18n="navAbout">Sobre</a>
+        <a href="#experiencia" data-i18n="navExperience">Experiência</a>
+        <a href="#contato" data-i18n="navContact">Contato</a>
+      </nav>
+      <div class="header-tools">
+        <button class="language-toggle" id="languageButton" type="button" aria-label="Switch to English">EN</button>
+        <a class="header-cta" href="mailto:gustavosousa.md20@gmail.com"><span data-i18n="talk">Vamos conversar</span> <span aria-hidden="true">↗</span></a>
+        <button class="mobile-toggle" type="button" id="menuButton" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
       </div>
     </div>
-    <div class="shell hero-baseline"><span>PORTFOLIO / 2026</span><span>PYTHON &nbsp; / &nbsp; LLMs &nbsp; / &nbsp; RAG &nbsp; / &nbsp; MLOps</span><a href="#projetos" data-i18n="scroll">Role para explorar ↓</a></div>
-  </section>
-  <div class="specialty-strip"><div class="shell specialty-inner" aria-label="Áreas de atuação"><span>AI ENGINEERING</span><b>✦</b><span>LLM AGENTS</span><b>✦</b><span>RAG SYSTEMS</span><b>✦</b><span>FULL-STACK AI</span><b>✦</b><span>MACHINE LEARNING</span></div></div>
-  <section class="section projects-section" id="projetos" aria-labelledby="projectsTitle">
-    <div class="shell">
-      <div class="section-head"><div><p class="section-label">01 <span>//</span> <span data-i18n="projectsKicker">TRABALHOS SELECIONADOS</span></p><h2 id="projectsTitle"><span data-i18n="projectsHeading">Projetos feitos para</span><br><span class="gradient-text" data-i18n="projectsAccent">funcionar de verdade.</span></h2><p class="section-intro" data-i18n="projectsIntro">Arquiteturas, aplicações e modelos com código aberto, decisões técnicas e resultados documentados.</p></div><span class="section-number">08 <small>PROJECTS</small></span></div>
-      <div class="projects-grid" id="projectsGrid"></div>
-      <div class="projects-end"><span data-i18n="moreGitHub">Outros experimentos e estudos estão disponíveis no meu GitHub.</span><a href="https://github.com/GustavoSousa777?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="allRepositories">Ver todos os repositórios ↗</a></div>
-    </div>
-  </section>
-  <section class="section about-section" id="sobre" aria-labelledby="aboutTitle"><div class="shell about-grid">
-    <div class="about-heading"><p class="section-label">02 <span>//</span> <span data-i18n="aboutKicker">SOBRE MIM</span></p><h2 id="aboutTitle" data-i18n="aboutHeading">Entre pesquisa, código e produto.</h2><div class="about-signature">G<span>S</span><span class="signature-glow"></span></div></div>
-    <div class="about-content"><p class="about-lead" data-i18n="aboutLead">Sou graduando em Engenharia de Software na UNDB, com experiência em dados na Vale e atuação em pesquisa aplicada em Visão Computacional.</p><p data-i18n="aboutParagraph">Meu trabalho conecta Machine Learning e IA Generativa à engenharia de software: construo APIs, integro bancos e ferramentas, avalio modelos e estruturo aplicações que podem ser mantidas, testadas e evoluídas. Tenho especial interesse em agentes, RAG e sistemas de IA confiáveis.</p><div class="stack-list"><div><span data-i18n="stackAI">IA aplicada</span><p>LLMs · RAG · LangGraph · Gemini · evals</p></div><div><span data-i18n="stackSoftware">Engenharia de software</span><p>Python · FastAPI · Next.js · TypeScript · PostgreSQL</p></div><div><span>ML & MLOps</span><p>PyTorch · XGBoost · MLflow · Docker · AWS · Azure</p></div></div></div>
-  </div></section>
-  <section class="section experience-section" id="experiencia" aria-labelledby="experienceTitle"><div class="shell"><div class="section-head"><div><p class="section-label">03 <span>//</span> <span data-i18n="expKicker">TRAJETÓRIA</span></p><h2 id="experienceTitle" data-i18n="expHeading">Experiência que virou entrega.</h2><p class="section-intro" data-i18n="expIntro">Software, dados, automação e pesquisa aplicada em visão computacional.</p></div></div><div class="experience-list" id="experienceList"></div></div></section>
-  <section class="contact-section" id="contato" aria-labelledby="contactTitle"><div class="shell contact-inner"><p class="section-label">04 <span>//</span> <span data-i18n="contactKicker">VAMOS CONVERSAR</span></p><h2 id="contactTitle"><span data-i18n="contactHeading">Vamos construir algo</span><br><span class="gradient-text" data-i18n="contactAccent">que faça diferença.</span></h2><p data-i18n="contactCopy">Aberto a oportunidades em Engenharia de IA, aplicações com LLMs e Machine Learning, preferencialmente remotas.</p><div class="contact-actions"><a class="button button-primary" href="mailto:gustavosousa.md20@gmail.com"><span data-i18n="emailMe">Enviar e-mail</span><span aria-hidden="true">↗</span></a><a class="button button-secondary" href="https://www.linkedin.com/in/gustavosousa777" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a></div><a class="contact-email" href="mailto:gustavosousa.md20@gmail.com">gustavosousa.md20@gmail.com</a></div></section>
-</main>
-<footer class="site-footer"><div class="shell footer-inner"><span class="footer-brand">[GS<span>.</span>] <small>AI ENGINEER</small></span><span>© <span id="year">2026</span> Gustavo Sousa</span><a href="#topo" data-i18n="backTop">Voltar ao topo ↑</a></div></footer>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="hero-ambience" aria-hidden="true"></div>
+      <div class="wrap hero-body">
+        <div class="hero-copy">
+          <div class="hero-overline"><span class="tiny-star" aria-hidden="true">✳</span><span data-i18n="heroEyebrow">ENGENHARIA DE IA / PORTFÓLIO 2026–27</span></div>
+          <h1 id="heroTitle"><span data-i18n="heroLine1">Construindo</span><br /><span data-i18n="heroLine2">inteligência</span><br /><em data-i18n="heroLine3">aplicada.</em></h1>
+          <div class="hero-lower"><p class="hero-text" data-i18n="heroDescription">Sou Gustavo Sousa. Transformo modelos, dados e ideias em sistemas de IA que podem ser testados, avaliados e utilizados no mundo real.</p><div class="hero-actions"><a class="btn btn-solid" href="#projetos"><span data-i18n="seeProjects">Ver projetos</span><span aria-hidden="true">↘</span></a><a class="btn btn-line" href="https://github.com/GustavoSousa777" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a></div></div>
+        </div>
+        <div class="hero-visual" aria-label="Escultura digital 3D abstrata representando sistemas de inteligência artificial">
+          <div class="hero-lightfall" aria-hidden="true"></div>
+          <div class="hero-wire hero-wire-one" aria-hidden="true"></div>
+          <div class="hero-wire hero-wire-two" aria-hidden="true"></div>
+          <div class="hero-core-fallback" aria-hidden="true"></div>
+          <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+          <span class="hero-visual-top" aria-hidden="true">ARTIFICIAL<br/>INTELLIGENCE</span>
+          <span class="hero-visual-bottom" aria-hidden="true"><span class="crosshair">✳</span> HUMAN THINKING<br/> × MACHINE INTELLIGENCE</span>
+          <div class="hero-visual-index" aria-hidden="true">01 / ∞</div>
+        </div>
+      </div>
+      <div class="wrap hero-foot"><span>GUSTAVO SOUSA <span class="foot-slash">/</span> SÃO LUÍS, BRASIL</span><span data-i18n="heroFoot">AGENTES · RAG · MACHINE LEARNING</span><a href="#projetos" aria-label="Descer para projetos"><span data-i18n="scroll">ROLE PARA EXPLORAR</span><span aria-hidden="true"> ↓</span></a></div>
+    </section>
+
+    <div class="signal-strip" aria-label="Especialidades"><div class="signal-inner"><span>BUILD</span><i>✳</i><span>EVALUATE</span><i>✳</i><span>DEPLOY</span><i>✳</i><span>AI AGENTS</span><i>✳</i><span>RAG SYSTEMS</span><i>✳</i><span>MODEL EVALUATION</span><i>✳</i><span>BUILD</span><i>✳</i><span>EVALUATE</span><i>✳</i><span>DEPLOY</span></div></div>
+
+    <section class="work section" id="projetos" aria-labelledby="projectsTitle">
+      <div class="wrap">
+        <div class="section-top"><span class="eyebrow"><span class="kicker-number">01</span> / <span data-i18n="projectsKicker">TRABALHO SELECIONADO</span></span><span class="corner-text">A SELECTION OF<br/>THINGS I'VE BUILT</span></div>
+        <div class="work-intro"><h2 id="projectsTitle" data-i18n="projectsHeading">Ideias viram<br/><em>engenharia.</em></h2><div class="work-intro-side"><span class="work-count">(08)</span><p data-i18n="projectsIntro">Aplicações e modelos que mostram o processo inteiro: problema, arquitetura, implementação, avaliação e entrega.</p></div></div>
+        <div class="featured-list" id="featuredProjects"></div>
+        <div class="lab-heading"><span class="eyebrow"><span class="kicker-number">02</span> / <span data-i18n="labKicker">EXPERIMENTOS & PESQUISA</span></span><p data-i18n="labIntro">Outros projetos, de fine-tuning a séries temporais.</p></div>
+        <div class="lab-grid" id="labProjects"></div>
+        <div class="work-bottom"><span data-i18n="allWorkNote">Cada projeto tem código e documentação públicos.</span><a href="https://github.com/GustavoSousa777?tab=repositories" target="_blank" rel="noopener noreferrer"><span data-i18n="allRepositories">Explorar todos os repositórios</span> <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="process section" aria-labelledby="processTitle"><div class="wrap process-layout"><div class="process-left"><span class="eyebrow"><span class="kicker-number">03</span> / <span data-i18n="approachKicker">COMO EU PENSO</span></span><h2 id="processTitle" data-i18n="approachTitle">Além do<br/><em>prompt.</em></h2><p data-i18n="approachDescription">Uma aplicação de IA só é boa quando funciona fora da demonstração. Meu foco é transformar possibilidades em software confiável.</p></div><div class="process-steps"><div class="step"><div class="step-n">01</div><div><h3 data-i18n="step1Title">Entender o problema</h3><p data-i18n="step1Desc">Definir o que deve melhorar, como medir e quais são as restrições.</p></div><span aria-hidden="true">↗</span></div><div class="step"><div class="step-n">02</div><div><h3 data-i18n="step2Title">Projetar e construir</h3><p data-i18n="step2Desc">Dados, modelos, APIs, interfaces, integrações e testes.</p></div><span aria-hidden="true">↗</span></div><div class="step"><div class="step-n">03</div><div><h3 data-i18n="step3Title">Avaliar e operar</h3><p data-i18n="step3Desc">Evals, rastreabilidade, falhas, segurança, custo e evolução.</p></div><span aria-hidden="true">↗</span></div></div></div></section>
+
+    <section class="about section" id="sobre" aria-labelledby="aboutTitle"><div class="wrap about-layout"><div class="about-photo-wrap"><div class="about-photo-frame"><img src="assets/gustavo-portrait.webp" alt="Retrato de Gustavo Sousa" loading="lazy" width="900" height="900" /></div><span class="photo-aside">AI / SOFTWARE<br/>ENGINEERING</span></div><div class="about-body"><span class="eyebrow"><span class="kicker-number">04</span> / <span data-i18n="aboutKicker">QUEM SOU</span></span><h2 id="aboutTitle" data-i18n="aboutHeading">Engenharia com<br/><em>curiosidade.</em></h2><p class="about-lead" data-i18n="aboutLead">Sou estudante de Engenharia de Software na UNDB, pesquisador em Visão Computacional e ex-estagiário de Análise de Dados na Vale.</p><p data-i18n="aboutParagraph">Trabalho na interseção entre IA Generativa, Machine Learning e engenharia de software. Gosto de compreender o problema, construir a solução e acompanhar o que acontece depois do deploy.</p><div class="skill-lines"><div><span>01 / AI</span><p>LLMs · RAG · LangGraph · Agents · Evals</p></div><div><span>02 / SOFTWARE</span><p>Python · FastAPI · TypeScript · Next.js · SQL</p></div><div><span>03 / DEPLOY</span><p>Docker · GitHub Actions · AWS · Azure · MLflow</p></div></div></div></div></section>
+
+    <section class="experience section" id="experiencia" aria-labelledby="experienceTitle"><div class="wrap"><div class="exp-header"><span class="eyebrow"><span class="kicker-number">05</span> / <span data-i18n="expKicker">TRAJETÓRIA</span></span><h2 id="experienceTitle" data-i18n="expHeading">Onde o trabalho<br/><em>aconteceu.</em></h2></div><div class="experience-list" id="experienceList"></div></div></section>
+
+    <section class="contact section" id="contato" aria-labelledby="contactTitle"><div class="wrap contact-inner"><span class="eyebrow"><span class="kicker-number">06</span> / <span data-i18n="contactKicker">PRÓXIMA CONVERSA</span></span><h2 id="contactTitle" data-i18n="contactHeading">Tem um problema<br/><em>para resolver?</em></h2><div class="contact-bottom"><p data-i18n="contactCopy">Aberto a oportunidades de Engenharia de IA e desenvolvimento de sistemas inteligentes, preferencialmente remotas.</p><div class="contact-links"><a class="contact-main" href="mailto:gustavosousa.md20@gmail.com"><span data-i18n="emailMe">Vamos conversar por e-mail</span><span aria-hidden="true">↗</span></a><div class="social-row"><a href="https://www.linkedin.com/in/gustavosousa777" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/GustavoSousa777" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> GUSTAVO SOUSA</span><span>ENGINEERING INTELLIGENCE / WITH PURPOSE</span><a href="#topo" data-i18n="backTop">VOLTAR AO INÍCIO ↑</a></div></footer>
 </body>
 </html>
