@@ -99,3 +99,11 @@ test('fix: Mentor image is lossless focused PNG and full-size source remains ava
   assert.equal(image.readUInt32BE(16),1555);
   assert.equal(image.readUInt32BE(20),782);
 });
+
+test('TicketAI showcase uses the actual clean interface without error output',()=>{
+  assert.match(js,/ticketai\/main\/docs\/screenshots\/interface\.png/);
+  assert.doesNotMatch(js,/ticketai\/main\/docs\/screenshots\/comparacao\.png/);
+});
+test('TicketAI title stays in view on narrow screens',()=>{
+  assert.match(css,/\.lab-card\[data-project="ticket"\] \.lab-visual img\{object-position:left center\}/);
+});

@@ -72,7 +72,7 @@ const PROJECTS = [
     summary:'Experimento de ajuste fino do Qwen2.5-0.5B para classificar chamados de TI por categoria e prioridade, comparando LoRA, QLoRA e modelo-base.',
     summaryEn:'Qwen2.5-0.5B fine-tuning experiment to categorize and prioritize IT support tickets, comparing LoRA, QLoRA, and the base model.',
     metric:'72,5% de acerto conjunto',metricEn:'72.5% joint accuracy',metricNote:'LoRA, 3 épocas, conjunto de validação',metricNoteEn:'LoRA, 3 epochs, validation set',
-    tags:['Qwen','LoRA','QLoRA','Python','PEFT'],repo:'ticketai',visual:'ticket',art:'LLM',image:'https://raw.githubusercontent.com/GustavoSousa777/ticketai/main/docs/screenshots/comparacao.png',
+    tags:['Qwen','LoRA','QLoRA','Python','PEFT'],repo:'ticketai',visual:'ticket',art:'LLM',image:'https://raw.githubusercontent.com/GustavoSousa777/ticketai/main/docs/screenshots/interface.png',
     points:['Dataset sintético de 300 chamados, com divisões de treino, validação e teste.','Treinamento de adaptadores com TRL/PEFT, controle de vazamento e comparação entre protocolos.','Resultados apresentados na validação; não se trata de desempenho comprovado em chamados reais.'],
     pointsEn:['Synthetic set of 300 tickets split into training, validation, and testing.','Adapter training with TRL/PEFT, leakage controls, and protocol comparisons.','Reported metric is on validation; real-world ticket performance has not been established.']
   },
