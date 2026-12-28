@@ -82,3 +82,20 @@ test('no mock projects, dangerous external-link patterns or misleading medical a
   assert.match(js,/protótipo acadêmico ainda não homologado/);
   assert.match(js,/rel="noopener noreferrer"/);
 });
+
+test('fix: external-link arrows use SVG rather than emoji-prone glyphs',()=>{
+  assert.doesNotMatch(html,/↗/);
+  assert.doesNotMatch(js,/↗/);
+  assert.match(html,/class="external-icon"/);
+  assert.match(js,/const UP_RIGHT_ICON = /);
+  assert.match(js,/class="feature-external"/);
+  assert.match(css,/\.feature-external \.external-icon/);
+});
+test('fix: Mentor image is lossless focused PNG and full-size source remains available',()=>{
+  assert.match(js,/mentor:'assets\/mentor-interface-hq\.png'/);
+  assert.match(js,/fullImage=p\.id==='mentor'\?'assets\/mentor-interface\.webp':img/);
+  const image=readFileSync(new URL('../assets/mentor-interface-hq.png',import.meta.url));
+  assert.equal(image.subarray(1,4).toString('ascii'),'PNG');
+  assert.equal(image.readUInt32BE(16),1555);
+  assert.equal(image.readUInt32BE(20),782);
+});
