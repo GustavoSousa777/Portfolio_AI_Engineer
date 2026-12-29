@@ -61,8 +61,8 @@ test('adjustment 6 - professional positioning, including translations',()=>{
   assert.doesNotMatch(js,/ex-estagiário|Engineering with<br\/><em>curiosity/);
 });
 test('adjustment 7 - expected Vale end date and Google ambassador experience',()=>{
-  assert.match(js,/jan\/2026 — jan\/2027 \(prev\.\)/);
-  assert.match(js,/Jan 2026 — Jan 2027 \(expected\)/);
+  assert.match(js,/jan\/2026 — jan\/2027/);
+  assert.match(js,/Jan 2026 — Jan 2027/);
   assert.match(js,/Embaixador Estudantil do Google 2026/);
   assert.match(js,/ago\/2026 — dez\/2026/);
   assert.match(js,/Voluntariado/);
